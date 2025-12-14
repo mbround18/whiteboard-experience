@@ -70,6 +70,7 @@ Click thumbnails to view full size:
 - Create rectangles and circles directly on canvas
 - Hotkeys: `R` — rectangle, `C` — circle
 - Styling: fill color, border (color, width, style, radius), shadow
+- Add texts to the shapes (double click them) and style it too
 - Shadow with color, opacity, and X/Y offset controls
 - Drag & resize like other objects
 
